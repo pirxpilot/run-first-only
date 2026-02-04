@@ -14,8 +14,8 @@ function runOnce(asyncFn) {
     queue.push(next);
 
     if (queue.length === 1) {
-      asyncFn(function () {
-        results = arguments;
+      asyncFn((...args) => {
+        results = args;
         queue.forEach(worker);
         queue = undefined;
       });
