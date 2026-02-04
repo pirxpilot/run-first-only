@@ -15,10 +15,8 @@
     "once",
     "memoize"
   ],
-  "dependencies": {},
   "devDependencies": {
-    "@pirxpilot/jshint": "~3",
-    "should": "~13"
+    "@biomejs/biome": "^2.3.14"
   },
   "scripts": {
     "test": "make check"
